@@ -50,9 +50,14 @@ header {
 }
 
 .logo img {
-    width: 55px;
-    height: 55px;
+    width: 85px;
+    height: 85px;
     object-fit: contain;
+    padding: 10px;
+    background: #f5f0df;
+    border-radius: 50%;
+    border: 2px solid #c9a646;
+    flex-shrink: 0;
 }
 
 .logo span {
